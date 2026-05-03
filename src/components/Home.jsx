@@ -91,7 +91,7 @@ export default function HomePage() {
           <motion.div
             initial={{ opacity: 0, y: 50 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5, duration: 1 }}
             className="relative mt-16 lg:my-auto pointer-events-none">
-            <img src="/tools-hero-image.svg" alt="Hero Illustration" className="hidden sm:flex sm:max-w-xl lg:max-w-full w-full mx-auto" />
+            <img src="/tools-hero-image.svg" alt="Hero Illustration" fetchpriority="high" className="hidden sm:flex sm:max-w-xl lg:max-w-full w-full mx-auto" />
           </motion.div>
         </div>
       </section>
