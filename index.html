@@ -15,14 +15,24 @@
   <link rel="icon" type="image/png" href="/logo.png" fetchpriority="low" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Preload critical resources -->
+  <!-- DNS prefetch for analytics (non-blocking) -->
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="dns-prefetch" href="https://www.google-analytics.com">
+
+  <!-- Preconnect to font and asset origins -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Preconnect to the image CDN used for the CTA background on the home page -->
+  <link rel="preconnect" href="https://images.allypdf.com" crossorigin>
 
+  <!-- Non-blocking font load: media="print" defers render until JS swaps it to "all" -->
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-    rel="stylesheet" media="print" onload="this.media='all'">
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap">
+  </noscript>
 
   <style>
     body {
@@ -50,7 +60,7 @@
     gtag('config', 'G-JS2TSSY2P2');
   </script>
 
-  <script type="module" src="/src/main.jsx" defer></script>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>
