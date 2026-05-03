@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
-import { motion } from "framer-motion";
+const { motion } = await import("framer-motion");
 import { useDispatch, useSelector } from "react-redux";
 import { ShieldCheck, Loader2, RefreshCw, ArrowLeft } from "lucide-react";
 import {

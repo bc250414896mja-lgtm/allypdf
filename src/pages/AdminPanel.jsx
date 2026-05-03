@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+const { motion, AnimatePresence } = await import('framer-motion');
 import {
   Shield, Mail, Clock, Reply, Trash2, Search, BarChart3, 
   MessageSquare, CheckCircle, AlertTriangle, RefreshCw, X, Send, 

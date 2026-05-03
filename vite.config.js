@@ -19,6 +19,8 @@ export default defineConfig({
           'jszip-vendor': ['jszip'],
           'react-vendor': ['react', 'react-dom', 'react-redux'],
           'router-utils': ['react-router-dom'],
+          'framer-motion-vendor': ['framer-motion'],
+          'lucide-react-vendor': ['lucide-react'],
         },
         // Optimize chunk names
         chunkFileNames: 'assets/[name]-[hash].js',

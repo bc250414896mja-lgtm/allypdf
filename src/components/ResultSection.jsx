@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+const { motion } = await import("framer-motion");
 import { CheckCircle } from "lucide-react";
 import { DownloadButton, StartOverButton } from "./Buttons";
 

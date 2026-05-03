@@ -1,5 +1,5 @@
 import { useState, useRef } from "react";
-import { motion } from "framer-motion";
+const { motion } = await import("framer-motion");
 import { useDispatch, useSelector } from "react-redux";
 import {
   Loader2,

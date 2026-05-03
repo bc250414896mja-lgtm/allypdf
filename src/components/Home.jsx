@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+const { motion, AnimatePresence } = await import('framer-motion');
 import { ArrowRight, Zap, Shield, FileOutput, Layers, ChevronRight } from 'lucide-react';
 import {
   MergePDFIcon, SplitPDFIcon, CompressImageIcon,
@@ -126,13 +126,12 @@ export default function HomePage() {
           </div>
 
           {/* Scannable List View (Not Big Grid Cards) */}
-          <motion.div layout className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-2">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-2">
             <AnimatePresence mode="popLayout">
               {filteredTools.map((tool) => {
                 const Icon = tool.icon;
                 return (
                   <motion.a
-                    layout
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, scale: 0.95 }}
@@ -159,7 +158,7 @@ export default function HomePage() {
                 )
               })}
             </AnimatePresence>
-          </motion.div>
+          </div>
 
         </div>
       </section>

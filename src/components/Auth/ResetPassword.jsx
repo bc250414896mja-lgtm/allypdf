@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import { motion } from "framer-motion";
+const { motion } = await import("framer-motion");
 import { useDispatch, useSelector } from "react-redux";
 import { Lock, Eye, EyeOff, CheckCircle, Loader2 } from "lucide-react";
 import { resetPassword, clearAuthError } from "../../store/slices/authSlice";

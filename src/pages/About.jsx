@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+const { motion } = await import('framer-motion');
 import {
   Shield, Zap, Heart, Globe, Users, Target, Award, Code,
 } from 'lucide-react';
