@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useSelector, useDispatch } from 'react-redux';
-import { motion, AnimatePresence } from 'framer-motion';
+const { motion, AnimatePresence } = await import('framer-motion');
 import { ChevronDown, Menu, X, User as DashboardIcon, LogOut, LayoutDashboard, ChevronRight } from 'lucide-react';
 import { logoutUser } from '../../store/slices/authSlice';
 import {

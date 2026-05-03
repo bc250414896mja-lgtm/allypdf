@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo } from 'react';
-import { motion } from 'framer-motion';
+const { motion } = await import('framer-motion');
 import { Link, useParams } from 'react-router-dom';
 import {
   Calendar, Clock, Eye, Tag, ArrowLeft, ArrowRight, BookOpen,

@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+const { motion, AnimatePresence } = await import("framer-motion");
 import { useSelector, useDispatch } from 'react-redux';
 import {
   FileText, Lock, Eye, EyeOff, Shield, Gift, Zap, Key, Layers, Settings2

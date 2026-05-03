@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+const { motion, AnimatePresence } = await import('framer-motion');
 import { Send, Mail, User, MessageSquare, FileText, CheckCircle, AlertCircle, MapPin, Clock, } from 'lucide-react';
 import FAQSection from '../components/FAQSection';
 import { contactApi } from '../api/contactApi';

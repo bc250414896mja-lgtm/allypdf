@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
+const { motion } = await import("framer-motion");
 import { ArrowLeft, FileText, Settings, ShieldAlert, Copyright, AlertCircle } from "lucide-react";
 
 export default function TermsOfService() {

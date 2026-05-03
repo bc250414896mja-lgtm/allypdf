@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+const { motion, AnimatePresence } = await import('framer-motion');
 import {
   FileText, Plus, Edit3, Trash2, Eye, Search, Filter, RefreshCw,
   ChevronLeft, ChevronRight, CheckCircle, AlertTriangle, X, Save,
