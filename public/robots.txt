@@ -1,0 +1,6 @@
+User-agent: *
+Disallow:
+Disallow: /admin
+Disallow: /admin/blog
+Disallow: /cgi-bin/
+Sitemap: https://allypdf.com/sitemap.xml

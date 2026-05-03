@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="1000" viewBox="0 0 1350 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="100%" stop-color="#091d33"/>
+    </linearGradient>
+
+    <linearGradient id="faceTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#443f5f" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#3c3658" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="faceLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#322553" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#211a33" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="faceRight" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#322553" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#3e2e66" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feColorMatrix in="b" type="matrix"
+        values="
+          1 0 0 0 0
+          0 1 0 0 0
+          0 0 1 0 0
+          0 0 0 0.35 0" result="bb"/>
+      <feMerge>
+        <feMergeNode in="bb"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <g id="cube">
+      <polygon points="0,-42 52,-16 0,10 -52,-16" fill="url(#faceTop)"/>
+      <polygon points="-52,-16 0,10 0,70 -52,44" fill="url(#faceLeft)"/>
+      <polygon points="52,-16 0,10 0,70 52,44" fill="url(#faceRight)"/>
+    </g>
+  </defs>
+
+  <rect width="1350" height="1000" fill="url(#bg)"/>
+
+  <g opacity="0.55" filter="url(#softBlur)">
+    <use href="#cube" transform="translate(0 175) scale(1.4) rotate(-10)"/>
+    <use href="#cube" transform="translate(180 115) scale(1.1) rotate(14)"/>
+    <use href="#cube" transform="translate(10 370) scale(1.7) rotate(-26)"/>
+    <use href="#cube" transform="translate(100 295) scale(0.8) rotate(8)"/>
+    <use href="#cube" transform="translate(100 210)  scale(1) rotate(-18)"/>
+    <use href="#cube" transform="translate(275 160) scale(0.48) rotate(22)"/>
+  </g>
+
+  <g opacity="0.62" filter="url(#softGlow)">
+    <use href="#cube" transform="translate(760 800) scale(1.75) rotate(10)"/>
+    <use href="#cube" transform="translate(840 950) scale(1.40) rotate(-8)"/>
+    <use href="#cube" transform="translate(1040 800) scale(1.7) rotate(24)"/>
+    <use href="#cube" transform="translate(1080 600) scale(1.45) rotate(-12)"/>
+    <use href="#cube" transform="translate(950 740) scale(1.5) rotate(22)"/>
+    <use href="#cube" transform="translate(820 790) scale(0.88) rotate(-18)"/>
+    <use href="#cube" transform="translate(690 930) scale(1.08) rotate(8)"/>
+    <use href="#cube" transform="translate(850 690) scale(0.72) rotate(-6)"/>
+    <use href="#cube" transform="translate(1020 660) scale(0.86) rotate(18)"/>
+    <use href="#cube" transform="translate(1140 640) scale(0.74) rotate(-10)"/>
+    <use href="#cube" transform="translate(1235 550) scale(1.22) rotate(12)"/>
+    <use href="#cube" transform="translate(1240 430) scale(0.92) rotate(-16)"/>
+    <use href="#cube" transform="translate(1120 520) scale(0.66) rotate(18)"/>
+    <use href="#cube" transform="translate(980 520)  scale(0.58) rotate(-8)"/>
+  </g>
+
+  <g opacity="0.35" filter="url(#softBlur)">
+    <use href="#cube" transform="translate(730 520) scale(0.38) rotate(12)"/>
+    <use href="#cube" transform="translate(860 600) scale(0.34) rotate(-10)"/>
+  </g>
+
+  <rect width="1350" height="1000" fill="#000" opacity="0.18"/>
+</svg>

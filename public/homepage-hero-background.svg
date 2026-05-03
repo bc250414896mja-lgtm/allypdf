@@ -1,0 +1,54 @@
+<svg width="1800" height="1013" viewBox="0 0 1800 1013" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="baseDark" x1="900" y1="0" x2="900" y2="1013" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061327"/>
+      <stop offset="40%" stop-color="#050F21"/>
+      <stop offset="100%" stop-color="#040817"/>
+    </linearGradient>
+
+    <radialGradient id="glowPinkBottom" cx="0" cy="0" r="1"
+      gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(800 1120) rotate(-90) scale(900 650)">
+      <stop offset="0%" stop-color="#EB6AB4" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#C05AA2" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#563064" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#050F21" stop-opacity="0"/>
+    </radialGradient>
+    
+    <radialGradient id="glowPurpleRight" cx="0" cy="0" r="1"
+      gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(1620 900) rotate(-110) scale(850 700)">
+      <stop offset="0%" stop-color="#5F54E5" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#4A4ACF" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#203575" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#050F21" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowTopRight" cx="0" cy="0" r="1"
+      gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(1500 -120) rotate(120) scale(900 900)">
+      <stop offset="0%" stop-color="#0FA9D9" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#1481C8" stop-opacity="0.6"/>
+      <stop offset="65%" stop-color="#0E335C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#050F21" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="blurSoft" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="85" />
+    </filter>
+  </defs>
+
+  <rect width="1800" height="1013" fill="url(#baseDark)"/>
+
+  <g filter="url(#blurSoft)">
+    <ellipse cx="1500" cy="-120" rx="900" ry="900" fill="url(#glowTopRight)"/>
+  </g>
+
+  <g filter="url(#blurSoft)">
+    <ellipse cx="800" cy="980" rx="900" ry="650" fill="url(#glowPinkBottom)"/>
+  </g>
+
+  <g filter="url(#blurSoft)">
+    <ellipse cx="1650" cy="900" rx="850" ry="700" fill="url(#glowPurpleRight)"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg width="1350" height="1000" viewBox="0 0 1350 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F5A80"/>
+      <stop offset="100%" stop-color="#0B3F5F"/>
+    </linearGradient>
+    <linearGradient id="tB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C4C6F"/>
+      <stop offset="100%" stop-color="#083A56"/>
+    </linearGradient>
+    <linearGradient id="tC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A415F"/>
+      <stop offset="100%" stop-color="#07334D"/>
+    </linearGradient>
+  </defs>
+
+  <g opacity="0.98">
+    <polygon points="-80,70 520,-50 390,260" fill="url(#tB)" opacity="0.95"/>
+    <polygon points="-120,260 390,260 120,520" fill="url(#tC)" opacity="0.70"/>
+    <polygon points="-140,360 120,520 -40,680" fill="url(#tC)" opacity="0.58"/>
+    <polygon points="60,190 240,330 20,420" fill="url(#tA)" opacity="0.55"/>
+    <polygon points="240,330 120,520 20,420" fill="url(#tB)" opacity="0.48"/>
+    <polygon points="240,330 360,520 120,520" fill="url(#tC)" opacity="0.42"/>
+
+    <polygon points="220,60 560,220 390,260" fill="url(#tA)" opacity="0.38"/>
+    <polygon points="-10,420 120,520 10,610" fill="url(#tC)" opacity="0.40"/>
+  </g>
+  
+  <g opacity="0.98">
+    <polygon points="1020,300 1330,280 1125,610" fill="url(#tB)" opacity="0.92"/>
+    <polygon points="1125,610 1330,280 1250,980" fill="url(#tC)" opacity="0.86"/>
+    <polygon points="1125,610 1250,980 980,920" fill="url(#tB)" opacity="0.80"/>
+    <polygon points="930,520 1125,610 980,920" fill="url(#tC)" opacity="0.68"/>
+
+    <polygon points="1275,360 1350,305 1330,540" fill="url(#tC)" opacity="0.55"/>
+    <polygon points="1330,540 1350,305 1350,930" fill="url(#tB)" opacity="0.48"/>
+    <polygon points="1295,860 1330,540 1350,930" fill="url(#tC)" opacity="0.40"/>
+
+    <polygon points="1080,250 1350,220 1330,280" fill="url(#tA)" opacity="0.28"/>
+  </g>
+
+  <g opacity="0.98" transform="translate(0 -90)">
+    <polygon points="680,730 1020,820 780,1085" fill="url(#tB)" opacity="0.92"/>
+    <polygon points="900,1015 955,760 440,1000" fill="url(#tB)" opacity="0.62"/>
+    <polygon points="925,1035 1210,720 1285,980" fill="url(#tB)" opacity="0.55" transform="translate(50 50)"/>
+  </g>
+</svg>
